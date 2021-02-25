@@ -36,7 +36,7 @@ All wires in the circuit have capacitance, and a piece of wire is charged up to 
 A wire is discharged down to LOW (pulled down) when current flows out of the wire to another LOW-level wire.
 If a piece of wire is only connected to other wires at the same voltage level, it will keep the same voltage level.
 
-Typically all the NMOS transistors in the circuit will have a threshold voltage *LOW < Vth < HIGH*.
+Typically all the NMOS transistors in the circuit will have a threshold voltage such that *LOW < Vth < HIGH*.
 This means that the NMOS transistors will only operate in the cut-off and saturation modes.
 Transistors which are part of logic gates typically have their source connected directly to LOW.
-In such a configuration, a HIGH level on the gate results in the transistor operating in saturation mode (as *HIGH>Vth*), essentially connecting the source and drain wires, pulling the drain down to LOW.
+In such a configuration, a HIGH level on the gate results in the transistor operating in saturation mode (as *HIGH > Vth*), essentially connecting the source and drain wires together, pulling the drain down to LOW.
