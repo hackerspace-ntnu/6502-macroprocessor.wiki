@@ -1,13 +1,16 @@
 *Assumes familiarity with logic gates*
 
 The 6502 consists of about 4500 n-channel MOSFET transistors.
-These transistors are connected in various ways to implement digital combinational logic gates. This article explains NMOS transistors from a digital perspective. However, transistors are analog devices, and their exact behavior depends on many factors which will not discussed here. Understanding the analog behavior of transistors is not necessary for understanding the function of transistors in digital circuits, but there are many good sources explaining it on the Internet.
+Transistors can act as electronically controlled open-close switches.
+This simple property of transistors is incredibly useful for implementing digital logic, and is easy to reason about.
+But for complex transistor circuits like the 6502, it is sometimes necessary to understand the analog behavior of transistors beyond the digital switch model.
 
 # Analog operation
 
 NMOS transistors have three terminals: source (S), drain (D) and gate (G).
 The current flowing through the source and drain is determined by the the voltages at the terminals.
 Ideally, no current flows into or out of the gate.
+
 The voltage from gate to source is denoted *Vgs*. *Vds* is the drain-to-source voltage.
 Each transistor has a threshold voltage property *Vth*.
 The current characteristics of the NMOS transistor can be divided into 3 regions (or modes of operation):
